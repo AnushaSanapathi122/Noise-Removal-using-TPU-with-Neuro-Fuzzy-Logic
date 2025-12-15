@@ -47,15 +47,17 @@ In this project, the TPU compute unit:
 
 Although this is not a real TPU, the arithmetic behavior closely resembles TPU-style computation used in machine learning accelerators.
 
+**Noise Removal Process**
 
+1. Noise level is analyzed using fuzzy membership functions
 
-### Noise Removal Process
+2. Weighted fuzzy rules compute how much noise should be removed
 
-1. The noisy signal is extended to higher precision.
-2. The fuzzy rule output is scaled down.
-3. A correction value is subtracted from the noisy signal.
-4. Underflow is prevented (output never goes below zero).
-5. The final clean signal is extracted.
+3. A correction value is generated and scaled
+
+4. The correction is subtracted from the noisy signal
+
+5. The final clean signal is produced safely without underflow
 
 This process removes noise **adaptively** based on its intensity.
 ### Output
