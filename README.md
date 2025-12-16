@@ -68,10 +68,8 @@ The final output:
 * Suppresses noise smoothly
 * Avoids abrupt changes or distortion
 
-
-
-
-
+**Simulation using GTKWave**
+<img width="1888" height="710" alt="Screenshot 2025-12-16 121618" src="https://github.com/user-attachments/assets/c0ea16ef-6efb-4a6c-9bfc-6c6c4ae9720c" />
 
 ### Summary
 
